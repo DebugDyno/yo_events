@@ -1,5 +1,50 @@
 {
   "success": true,
-  "message": "No live matches at the moment",
-  "data": []
+  "message": "Live matches fetched successfully",
+  "total": 2,
+  "updatedAt": "08/12/2026, 01:27:26 PM",
+  "data": [
+    {
+      "id": 1,
+      "isLive": true,
+      "contentId": "4251324",
+      "name": "MDV vs BHU",
+      "genre": "cricket",
+      "language": "english",
+      "provider": "FanCode",
+      "content_type": "sport",
+      "image": [
+        "https://images.ottplay.com/backdrops/e04722d43e2258e4a9d331a10d69dd61.jpg"
+      ],
+      "posters": [
+        "https://images.ottplay.com/posters/5f008ea1bcfb42ad80bab198b049d112.jpg"
+      ],
+      "providerInfo": {
+        "id": "63ce216c483822001ca300a4",
+        "name": "FanCode",
+        "hashId": "c60fe425e3269"
+      }
+    },
+    {
+      "id": 2,
+      "isLive": true,
+      "contentId": "4251323",
+      "name": "NEP-A vs BRN",
+      "genre": "cricket",
+      "language": "english",
+      "provider": "FanCode",
+      "content_type": "sport",
+      "image": [
+        "https://images.ottplay.com/backdrops/bd9832224aa7d21bfd92a76c14ad5741.jpg"
+      ],
+      "posters": [
+        "https://images.ottplay.com/posters/97affbe5df3cdc3371161d92dc05c251.jpg"
+      ],
+      "providerInfo": {
+        "id": "63ce216c483822001ca300a4",
+        "name": "FanCode",
+        "hashId": "c60fe425e3269"
+      }
+    }
+  ]
 }
