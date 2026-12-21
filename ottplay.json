@@ -2,10 +2,31 @@
   "success": true,
   "message": "Live matches fetched successfully",
   "total": 3,
-  "updatedAt": "21/12/2026, 04:55:02 AM",
+  "updatedAt": "21/12/2026, 07:56:24 AM",
   "data": [
     {
       "id": 1,
+      "isLive": true,
+      "contentId": "4250960",
+      "name": "AUS vs NZ",
+      "genre": "cricket",
+      "language": "english",
+      "provider": "FanCode",
+      "content_type": "sport",
+      "image": [
+        "https://images.ottplay.com/backdrops/1f1254adedc1296f00ecb3c76958fe9c.jpg"
+      ],
+      "posters": [
+        "https://images.ottplay.com/posters/e4e76400c2ca9b843cd9cdc85f964f05.jpg"
+      ],
+      "providerInfo": {
+        "id": "63ce216c483822001ca300a4",
+        "name": "FanCode",
+        "hashId": "c60fe425e3269"
+      }
+    },
+    {
+      "id": 2,
       "isLive": true,
       "contentId": "4249539",
       "name": "TAS-W vs VCT-W",
@@ -26,7 +47,7 @@
       }
     },
     {
-      "id": 2,
+      "id": 3,
       "isLive": true,
       "contentId": "1090560170",
       "name": "2nd ODI - 21 Dec 2026",
@@ -48,27 +69,6 @@
         "id": "5f456c2aff9ccd034434e6fd",
         "name": "SonyLIV",
         "hashId": "100dc02b90dfc"
-      }
-    },
-    {
-      "id": 3,
-      "isLive": true,
-      "contentId": "4251265",
-      "name": "WI-W vs PAK-W",
-      "genre": "cricket",
-      "language": "english",
-      "provider": "FanCode",
-      "content_type": "sport",
-      "image": [
-        "https://images.ottplay.com/backdrops/b30bb64c93444f802873532923aeced9.jpg"
-      ],
-      "posters": [
-        "https://images.ottplay.com/posters/c1c21afb1bdcbcaf145ff0115e1b25a8.jpg"
-      ],
-      "providerInfo": {
-        "id": "63ce216c483822001ca300a4",
-        "name": "FanCode",
-        "hashId": "c60fe425e3269"
       }
     }
   ]
