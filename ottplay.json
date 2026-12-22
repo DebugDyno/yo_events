@@ -1,5 +1,29 @@
 {
   "success": true,
-  "message": "No live matches at the moment",
-  "data": []
+  "message": "Live matches fetched successfully",
+  "total": 1,
+  "updatedAt": "22/12/2026, 07:00:52 AM",
+  "data": [
+    {
+      "id": 1,
+      "isLive": true,
+      "contentId": "4250623",
+      "name": "WTGL 2026",
+      "genre": "golf",
+      "language": "english",
+      "provider": "FanCode",
+      "content_type": "sport",
+      "image": [
+        "https://images.ottplay.com/backdrops/6e3bc8555a8e0d4a5ad78c8c448cdf04.jpg"
+      ],
+      "posters": [
+        "https://images.ottplay.com/posters/159948653ea1f6c4009a4bc363c635eb.jpg"
+      ],
+      "providerInfo": {
+        "id": "63ce216c483822001ca300a4",
+        "name": "FanCode",
+        "hashId": "c60fe425e3269"
+      }
+    }
+  ]
 }
