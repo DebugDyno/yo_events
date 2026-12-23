@@ -1,5 +1,50 @@
 {
   "success": true,
-  "message": "No live matches at the moment",
-  "data": []
+  "message": "Live matches fetched successfully",
+  "total": 2,
+  "updatedAt": "23/12/2026, 08:29:07 PM",
+  "data": [
+    {
+      "id": 1,
+      "isLive": true,
+      "contentId": "4251116",
+      "name": "YSG vs MAT",
+      "genre": "cricket",
+      "language": "english",
+      "provider": "FanCode",
+      "content_type": "sport",
+      "image": [
+        "https://images.ottplay.com/backdrops/3c7169badee333cf97c28e77c674455d.jpg"
+      ],
+      "posters": [
+        "https://images.ottplay.com/posters/a6d282810e23b10848a466eed12a526e.jpg"
+      ],
+      "providerInfo": {
+        "id": "63ce216c483822001ca300a4",
+        "name": "FanCode",
+        "hashId": "c60fe425e3269"
+      }
+    },
+    {
+      "id": 2,
+      "isLive": true,
+      "contentId": "4251685",
+      "name": "ACME vs SER",
+      "genre": "cricket",
+      "language": "english",
+      "provider": "FanCode",
+      "content_type": "sport",
+      "image": [
+        "https://images.ottplay.com/backdrops/c90ce155f87d9c4cd098de016214b5d9.jpg"
+      ],
+      "posters": [
+        "https://images.ottplay.com/posters/09fedfe9528a83c317636f885f65a037.jpg"
+      ],
+      "providerInfo": {
+        "id": "63ce216c483822001ca300a4",
+        "name": "FanCode",
+        "hashId": "c60fe425e3269"
+      }
+    }
+  ]
 }
