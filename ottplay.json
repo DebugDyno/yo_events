@@ -1,5 +1,54 @@
 {
   "success": true,
-  "message": "No live matches at the moment",
-  "data": []
+  "message": "Live matches fetched successfully",
+  "total": 2,
+  "updatedAt": "23/12/2026, 06:43:43 AM",
+  "data": [
+    {
+      "id": 1,
+      "isLive": true,
+      "contentId": "4250624",
+      "name": "WTGL 2026",
+      "genre": "golf",
+      "language": "english",
+      "provider": "FanCode",
+      "content_type": "sport",
+      "image": [
+        "https://images.ottplay.com/backdrops/e9ca8ef302f580110d3f60628be4d704.jpg"
+      ],
+      "posters": [
+        "https://images.ottplay.com/posters/fe13b97be2c13fd21f326d191897cc2e.jpg"
+      ],
+      "providerInfo": {
+        "id": "63ce216c483822001ca300a4",
+        "name": "FanCode",
+        "hashId": "c60fe425e3269"
+      }
+    },
+    {
+      "id": 2,
+      "isLive": true,
+      "contentId": "1090560452",
+      "name": "3rd ODI - 23 Dec 2026",
+      "genre": "cricket",
+      "language": "english",
+      "provider": "SonyLIV",
+      "content_type": "sport",
+      "image": [
+        "https://images.ottplay.com/images/1fba9ec9807e3778ea1dcdaf193247fb.jpg",
+        "https://images.ottplay.com/images/a3c69d69c69dd15fdda7dd4acc2b93c8.jpg",
+        "https://images.ottplay.com/images/a42d806d6202f271c5525de2998790c0.jpg",
+        "https://images.ottplay.com/images/01943dd75930c36d7283a5472173ed32.jpg",
+        "https://images.ottplay.com/images/90b1cffb264ce1f19e30a4dcaebaa1ea.jpg"
+      ],
+      "posters": [
+        "https://images.ottplay.com/posters/c3b9516bfe7bef0025e2272b52c8f5f7.jpg"
+      ],
+      "providerInfo": {
+        "id": "5f456c2aff9ccd034434e6fd",
+        "name": "SonyLIV",
+        "hashId": "100dc02b90dfc"
+      }
+    }
+  ]
 }
