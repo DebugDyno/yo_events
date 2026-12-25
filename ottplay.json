@@ -1,5 +1,29 @@
 {
   "success": true,
-  "message": "No live matches at the moment",
-  "data": []
+  "message": "Live matches fetched successfully",
+  "total": 1,
+  "updatedAt": "25/12/2026, 06:13:36 PM",
+  "data": [
+    {
+      "id": 1,
+      "isLive": true,
+      "contentId": "4251688",
+      "name": "WAL vs BLS",
+      "genre": "cricket",
+      "language": "english",
+      "provider": "FanCode",
+      "content_type": "sport",
+      "image": [
+        "https://images.ottplay.com/backdrops/9c0f78e5b261a14bccc37d81321bd8f3.jpg"
+      ],
+      "posters": [
+        "https://images.ottplay.com/posters/4303aedcbfbfc5a8dc3718b837b6a571.jpg"
+      ],
+      "providerInfo": {
+        "id": "63ce216c483822001ca300a4",
+        "name": "FanCode",
+        "hashId": "c60fe425e3269"
+      }
+    }
+  ]
 }
