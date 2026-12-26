@@ -1,5 +1,29 @@
 {
   "success": true,
-  "message": "No live matches at the moment",
-  "data": []
+  "message": "Live matches fetched successfully",
+  "total": 1,
+  "updatedAt": "26/12/2026, 08:44:07 AM",
+  "data": [
+    {
+      "id": 1,
+      "isLive": true,
+      "contentId": "4250961",
+      "name": "AUS vs NZ",
+      "genre": "cricket",
+      "language": "english",
+      "provider": "FanCode",
+      "content_type": "sport",
+      "image": [
+        "https://images.ottplay.com/backdrops/be64a74f477d435d48e08b19122b91a0.jpg"
+      ],
+      "posters": [
+        "https://images.ottplay.com/posters/c007b48261a3a062d1ae735f8e5f98b9.jpg"
+      ],
+      "providerInfo": {
+        "id": "63ce216c483822001ca300a4",
+        "name": "FanCode",
+        "hashId": "c60fe425e3269"
+      }
+    }
+  ]
 }
