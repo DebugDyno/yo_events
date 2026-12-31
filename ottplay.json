@@ -1,5 +1,50 @@
 {
   "success": true,
-  "message": "No live matches at the moment",
-  "data": []
+  "message": "Live matches fetched successfully",
+  "total": 2,
+  "updatedAt": "31/12/2026, 05:01:25 PM",
+  "data": [
+    {
+      "id": 1,
+      "isLive": true,
+      "contentId": "4251697",
+      "name": "BLS vs ACME",
+      "genre": "cricket",
+      "language": "english",
+      "provider": "FanCode",
+      "content_type": "sport",
+      "image": [
+        "https://images.ottplay.com/backdrops/70e9e662c97a908e24bdc9d9f11786fa.jpg"
+      ],
+      "posters": [
+        "https://images.ottplay.com/posters/82e6300696ded5e7bbea951377bfefce.jpg"
+      ],
+      "providerInfo": {
+        "id": "63ce216c483822001ca300a4",
+        "name": "FanCode",
+        "hashId": "c60fe425e3269"
+      }
+    },
+    {
+      "id": 2,
+      "isLive": true,
+      "contentId": "4251284",
+      "name": "STR vs STA",
+      "genre": "cricket",
+      "language": "english",
+      "provider": "FanCode",
+      "content_type": "sport",
+      "image": [
+        "https://images.ottplay.com/backdrops/3af975468124bf750b88dbc43d923926.jpg"
+      ],
+      "posters": [
+        "https://images.ottplay.com/posters/7d06036c8d40bae28ed2a482c1918be0.jpg"
+      ],
+      "providerInfo": {
+        "id": "63ce216c483822001ca300a4",
+        "name": "FanCode",
+        "hashId": "c60fe425e3269"
+      }
+    }
+  ]
 }
