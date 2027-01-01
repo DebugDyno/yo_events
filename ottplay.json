@@ -1,5 +1,54 @@
 {
   "success": true,
-  "message": "No live matches at the moment",
-  "data": []
+  "message": "Live matches fetched successfully",
+  "total": 2,
+  "updatedAt": "01/01/2027, 12:06:45 PM",
+  "data": [
+    {
+      "id": 1,
+      "isLive": true,
+      "contentId": "4251285",
+      "name": "REN vs SIX",
+      "genre": "cricket",
+      "language": "english",
+      "provider": "FanCode",
+      "content_type": "sport",
+      "image": [
+        "https://images.ottplay.com/backdrops/ff0b5f80c09c3bb94f5fa9ac9c98513f.jpg"
+      ],
+      "posters": [
+        "https://images.ottplay.com/posters/63bfaf17b25a626bf66d168b6130673f.jpg"
+      ],
+      "providerInfo": {
+        "id": "63ce216c483822001ca300a4",
+        "name": "FanCode",
+        "hashId": "c60fe425e3269"
+      }
+    },
+    {
+      "id": 2,
+      "isLive": true,
+      "contentId": "1090561235",
+      "name": "Day 1 - 1 Jan 2027",
+      "genre": "tennis",
+      "language": "english",
+      "provider": "SonyLIV",
+      "content_type": "sport",
+      "image": [
+        "https://images.ottplay.com/images/1ea3a0ff8cb195edaf90332e03ae1684.jpg",
+        "https://images.ottplay.com/images/27285f0b6f57ada142a242f59655a09f.jpg",
+        "https://images.ottplay.com/images/4a52aa1bfc62dab2847e08b168672803.jpg",
+        "https://images.ottplay.com/images/41720d1dd40320f34a19396d350fb502.jpg",
+        "https://images.ottplay.com/images/f58a55d37a66f4daac5f3d2faaaa0a93.jpg"
+      ],
+      "posters": [
+        "https://images.ottplay.com/posters/4970a36608018128b001dd2524c60d92.jpg"
+      ],
+      "providerInfo": {
+        "id": "5f456c2aff9ccd034434e6fd",
+        "name": "SonyLIV",
+        "hashId": "100dc02b90dfc"
+      }
+    }
+  ]
 }
